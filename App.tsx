@@ -1,12 +1,20 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View, ScrollView } from 'react-native';
+import ProviderJuego from './providers/ProviderJuego';
+import BotonInicio from './componentes/BotonInicio';
+import ContenedorCartas from './componentes/ContenedorCartas';
+import ListadoPartida from './componentes/ListadoPartida';
+
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <ProviderJuego>
+        <View>
+            <BotonInicio />
+            <ContenedorCartas />
+            <ListadoPartida />
+        </View>
+    </ProviderJuego>
   );
 }
 
